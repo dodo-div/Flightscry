@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Flightscry" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bpkCoreAccent</item>
+        <item name="colorPrimaryVariant">@color/bpkCoreAccent</item>
+        <item name="colorOnPrimary">@color/bpkTextOnDark</item>
+    </style>
+</resources>
